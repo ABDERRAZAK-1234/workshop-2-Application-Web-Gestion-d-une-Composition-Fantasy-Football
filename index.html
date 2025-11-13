@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Fantasy Football GenV</title>
+  </head>
+  <body>
+    <header class="shadow-lg">
+      <nav class="flex justify-between p-2">
+        <div class="text-xl content-center">Fantasy Football GenV</div>
+        <div class="mr-3 border rounded p-3 cursor-pointer">
+          <button id="ajouter_un_joueur">Ajouter un joueur</button>
+        </div>
+      </nav>
+    </header>
+    <section class="grid  grid-cols-2 h-96">
+      <!-- list players -->
+      <section id="listJoueurs" class="joueurs_Desponible border-4 w-52 grid overflow-auto">
+        <div>
+          <select class="border py-1 bg-green-400 rounded-lg mb-2" name="" id="">
+            <option value="">Attaquants</option>
+            <option value="">Milieux</option>
+            <option value="">Défenseurs</option>
+            <option value="">Gardian</option>
+          </select>
+        </div>
+        <div
+        class="cartPlayer joueur_n1 w-40 grid p-6 items-center text-center ml-4 border-2 my-2 rounded-md"
+        >
+        <div>
+            <img class="w-20 rounded-full ml-4" src="img/image1.jpg" alt="" />
+        </div>
+          <label for="nom">Abdrrazak</label>
+          <label for="poste">Attaquants</label>
+          <label for="prix">1m$</label>
+        </div>
+        <div
+          class="cartPlayer joueur_n1 w-40 grid p-6 items-center text-center ml-4 border-2 my-2 rounded-md"
+        >
+          <img class="w-20 rounded-full ml-4" src="img/image2.jpg" alt="" />
+          <label for="nom">Abdrrazak</label>
+          <label class="text-red-600" for="poste">Attaquants</label>
+          <label class="text-blue-600" for="nationalité">France</label>
+          <label class="text-fuchsia-950" for="prix">1m$</label>
+        </div>
+      </section>
+      <!-- tiran -->
+      <section
+      class=" mr-9 grid bg-green-700 px-2" style="height: 500px; width: 500px;">
+      <div class="flex text-center items-end text-white justify-evenly gap-3">
+        <div class="bg-red-600 py-2 rounded-lg"><a href="">Ajouter un Attaquants</a></div>
+        <div class="bg-red-600 py-2 rounded-lg"><a href="">Ajouter un Attaquants</a></div>
+        <div class="bg-red-600 py-2 rounded-lg"><a href="">Ajouter un Attaquants</a></div>
+      </div>
+      <div class="flex text-center items-end text-white justify-evenly gap-3">
+        <div class="bg-yellow-400 py-2 rounded-lg"><a href="">Ajouter un Milieux</a></div>
+        <div class="bg-yellow-400 py-2 rounded-lg"><a href="">Ajouter un Milieux</a></div>
+        <div class="bg-yellow-400 py-2 rounded-lg"><a href="">Ajouter un Milieux</a></div>
+      </div>
+      <div class="flex text-center items-end text-white justify-evenly gap-3">
+        <div class="bg-green-500 py-2 rounded-lg"><a href="">Ajouter un Défenseurs</a></div>
+        <div class="bg-green-500 py-2 rounded-lg"><a href="">Ajouter un Défenseurs</a></div>
+        <div class="bg-green-500 py-2 rounded-lg"><a href="">Ajouter un Défenseurs</a></div>
+        <div class="bg-green-500 py-2 rounded-lg"><a href="">Ajouter un Défenseurs</a></div>
+      </div>
+      <div class="flex items-center justify-center text-white">
+        <div class="bg-blue-500 py-2 rounded-lg"><a href="">Ajouter un Gardian</a></div>
+      </div>
+    </section>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

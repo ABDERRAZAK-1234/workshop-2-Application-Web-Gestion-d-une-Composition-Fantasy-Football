@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body>
+    <section class="grid place-items-center my-12 ">
+        <form action="" class=" bg-green-400 w-96 border rounded-lg p-10">
+            <div class="text-2xl pb-3">Ajouter un nouveau joueur</div>
+        <div class="mb-3">
+            <label for="nom">Nom Complet: </label>
+            <input type="text" name="nom" id="" class="rounded-md py-1">
+        </div>
+        <div class="mb-3">
+            <label for="nom">poste: </label>
+            <select name="poste" id="" class="w-48 rounded-md p-1">
+                <option value="Gardian">Gardian</option>
+                <option value="Défenseurs">Défenseurs</option>
+                <option value="Milieux">Milieux</option>
+                <option value="Attaquants">Attaquants</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="nationalites">Nationalité</label>
+            <input class="rounded-md p-2" type="text">
+        </div>
+        <div>
+            <label for="nom">prix: </label>
+            <input type="number" name="prix" id="" class="p-1 rounded-lg">
+        </div>
+        <div class="text-center pt-4 flex justify-between">
+            <a id="btn_annuler" href="index.html" class="border border-white py-2 px-4 rounded-md">Annuler</a>
+            <a id="btn_ajouter" href="" class="border border-white py-2 px-4 rounded-md">Ajouter</a>
+        </div>
+    </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
