@@ -8,15 +8,15 @@
 </head>
 <body>
     <section class="grid place-items-center my-12 ">
-        <form action="" class=" bg-green-400 w-96 border rounded-lg p-10">
+        <form action="" id="formAjouterJoueur" class=" bg-green-400 w-96 border rounded-lg p-10">
             <div class="text-2xl pb-3">Ajouter un nouveau joueur</div>
         <div class="mb-3">
             <label for="nom">Nom Complet: </label>
-            <input type="text" name="nom" id="" class="rounded-md py-1">
+            <input type="text" name="nom" id="nom" class="rounded-md py-1">
         </div>
         <div class="mb-3">
             <label for="nom">poste: </label>
-            <select name="poste" id="" class="w-48 rounded-md p-1">
+            <select name="poste" id="poste" class="w-48 rounded-md p-1">
                 <option value="Gardian">Gardian</option>
                 <option value="Défenseurs">Défenseurs</option>
                 <option value="Milieux">Milieux</option>
@@ -25,11 +25,11 @@
         </div>
         <div class="mb-3">
             <label for="nationalites">Nationalité</label>
-            <input class="rounded-md p-2" type="text">
+            <input class="rounded-md p-2" type="text" id="nationalites">
         </div>
         <div>
             <label for="nom">prix: </label>
-            <input type="number" name="prix" id="" class="p-1 rounded-lg">
+            <input type="number" name="prix" id="prix" class="p-1 rounded-lg">
         </div>
         <div class="text-center pt-4 flex justify-between">
             <a id="btn_annuler" href="index.html" class="border border-white py-2 px-4 rounded-md">Annuler</a>

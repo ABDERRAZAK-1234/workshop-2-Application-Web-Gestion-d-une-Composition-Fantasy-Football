@@ -47,3 +47,30 @@ function afficherJoueurs(){
         countiner.appendChild(cartjoueur);
     })
 }
+
+// ajouter dans local storage
+let nom = document.getElementById('nom').value;
+let poste = document.getElementById('poste').value;
+let nationalites = document.getElementById('nationalites').value;
+let prix = document.getElementById('prix').value;
+let btn_ajouter = document.getElementById('btn_ajouter');
+let formAjouterJoueur = document.getElementById('formAjouterJoueur');
+
+const joueurform = {
+  nom: nom,
+  poste : poste,
+  nationalites : nationalites,
+  prix : prix
+
+}
+const objetJSON = JSON.stringify(joueurform);
+
+btn_ajouter.addEventListener('click',function(){
+})
+
+localStorage.setItem('joueurform',objetJSON);
+// Joueurs.push(objetJSON);
+formAjouterJoueur.reset();
+console.log('données enregestrie');
+console.log(objetJSON);
+
